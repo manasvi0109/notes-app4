@@ -1,0 +1,12 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/notesapp
+    username: notesapp_user
+    password: postgres
+    driver-class-name: org.postgresql.Driver
+
+jwt:
+  secret: mySecretKey123456789012345678901234567890
+
+cors:
+  allowed-origins: http://localhost:3000,https://notes-app4.vercel.app
